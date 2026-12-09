@@ -203,22 +203,23 @@ p.lead{color:var(--color-text-primary)}
 .bismillah,.salawat,.gate-bismillah,.gate-salawat,.verse .arabic{font-family:"Amiri",serif;letter-spacing:0;font-style:normal}
 /* ---- A. gate ---- */
 #gate{flex-direction:column;background:var(--lattice-d),radial-gradient(ellipse at 50% -10%,rgba(8,127,194,.28),transparent 55%),linear-gradient(180deg,var(--color-deep-green),var(--color-forest-green) 58%,var(--color-deep-green));background-size:64px 64px,auto,auto}
-#gate::before{content:"";position:absolute;inset:46px 16px 16px;border:1px solid var(--color-border-gold);border-radius:230px 230px 16px 16px;pointer-events:none}
+#gate::before{content:"";position:absolute;inset:46px 10px 12px;z-index:0;border:1px solid var(--color-border-gold);border-radius:230px 230px 16px 16px;pointer-events:none}
 #gate .flag-strip{position:absolute;top:0;left:0;right:0;z-index:3}
 .gate-inner{position:relative;z-index:2;padding:64px 24px 48px;width:min(94vw,430px)}
 .gate-inner .eyebrow{color:var(--color-gold-light);margin-bottom:4px}
 .gate-bismillah{font-size:30px;line-height:1.9;color:var(--color-gold-light)}
 .gate-salawat{font-size:22px;line-height:2;color:#fff;margin:0 0 30px}
-.envelope{width:min(86vw,350px);height:238px;margin:0 auto 34px;filter:drop-shadow(0 24px 36px rgba(0,0,0,.45))}
-.env-body{background:linear-gradient(160deg,#fff,#F8F7F0 58%,#efe9d8);border:1px solid var(--color-border-gold);border-radius:12px}
-.env-body::before{content:"";position:absolute;inset:9px;border:1px solid var(--color-border-gold);border-radius:8px;background:none;z-index:1}
-.env-body::after{background:linear-gradient(115deg,transparent 49.7%,rgba(197,164,90,.35) 50%,transparent 50.3%),linear-gradient(-115deg,transparent 49.7%,rgba(197,164,90,.35) 50%,transparent 50.3%)}
+.envelope{width:min(82vw,340px);height:238px;margin:0 auto 34px;position:relative;z-index:2;filter:drop-shadow(0 24px 36px rgba(0,0,0,.45))}
+.env-body{background-color:#fff;background-image:linear-gradient(135deg,#111 25%,transparent 25%),linear-gradient(225deg,#111 25%,transparent 25%),linear-gradient(45deg,#111 25%,transparent 25%),linear-gradient(315deg,#111 25%,#fff 25%);background-position:17px 0,17px 0,0 0,0 0;background-size:34px 34px;border:1px solid var(--color-antique-gold);border-radius:12px}
+.env-body::before{content:"";position:absolute;inset:9px;border:1px solid var(--color-antique-gold);border-radius:8px;background:none;z-index:1;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.env-body::after{background:linear-gradient(115deg,transparent 49.7%,rgba(197,164,90,.45) 50%,transparent 50.3%),linear-gradient(-115deg,transparent 49.7%,rgba(197,164,90,.45) 50%,transparent 50.3%)}
 .env-flap{height:46%;background-image:linear-gradient(180deg,rgba(0,63,39,.10),rgba(0,63,39,.34)),var(--blue-tile);background-size:auto,36px 36px;border-bottom:2px solid var(--color-antique-gold)}
-.env-names{position:absolute;left:14px;right:14px;bottom:20px;z-index:3;text-align:center}
-.env-names .orn{margin:0 auto 4px}.env-names .orn::before,.env-names .orn::after{width:44px}
-.gate-invite{font-family:var(--caps);font-size:19px;letter-spacing:.3em;color:var(--color-forest-green);text-transform:uppercase}
+.env-names{position:absolute;left:50%;transform:translateX(-50%);bottom:14px;z-index:3;text-align:center;width:max-content;max-width:78%;padding:7px 18px 8px;background:linear-gradient(160deg,var(--color-forest-green),var(--color-deep-green));border:1px solid var(--color-antique-gold);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.4),inset 0 0 0 1px rgba(231,214,160,.35)}
+.env-names .orn{display:none}
+.gate-invite{font-family:var(--caps);font-size:16px;line-height:1.45;letter-spacing:.26em;color:var(--color-gold-light);text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.35)}
 body.urdu .gate-invite{font-family:var(--urdu);font-size:25px;letter-spacing:0;text-transform:none;line-height:1.9}
-.seal{top:46%;width:70px;height:70px;background:radial-gradient(circle at 34% 28%,#f4e7c3,var(--color-antique-gold) 58%,#9a7b2d);color:var(--color-deep-green);border:1px solid var(--color-gold-light);box-shadow:0 8px 20px rgba(0,0,0,.4),inset 0 0 0 4px rgba(125,100,40,.3);font-family:var(--caps);font-size:19px;letter-spacing:.06em}
+.seal{top:46%;z-index:4;width:76px;height:76px;padding:3px;background:linear-gradient(160deg,#f4e7c3,var(--color-antique-gold) 58%,#9a7b2d);border:1px solid var(--color-gold-light);box-shadow:0 8px 20px rgba(0,0,0,.45);overflow:hidden}
+.seal img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:center 38%}
 #openBtn{background:var(--color-ivory);color:var(--color-forest-green);border:1px solid var(--color-antique-gold);border-radius:999px;padding:16px 46px;font-family:var(--caps);letter-spacing:.2em;font-size:13px;box-shadow:0 12px 28px rgba(0,0,0,.4);transition:background .3s,color .3s}
 #openBtn:hover{background:var(--color-gold-light)}
 body.urdu #openBtn{font-family:var(--urdu);letter-spacing:0;font-size:17px}
@@ -333,7 +334,7 @@ body.urdu .salawat,body.urdu .gate-salawat,body.urdu .gate-bismillah,body.urdu .
     <p class="gate-salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ</p>
     <div class="envelope" aria-hidden="true">
       <div class="env-body"></div><div class="env-flap"></div>
-      <div class="seal">A &amp; I</div>
+      <div class="seal"><img src="dome-photo.jpg" alt=""></div>
       <div class="env-names"><div class="orn">✦</div><p class="gate-invite" data-t="gateInvite"></p><div class="orn">✦</div></div>
     </div>
     <button id="openBtn" type="button" data-t="tapOpen"></button>
