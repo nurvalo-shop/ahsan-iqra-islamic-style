@@ -205,7 +205,8 @@ section{background-image:var(--lattice);background-size:60px 60px}
 .env-flap{height:47%;background-image:linear-gradient(180deg,rgba(0,60,34,.12),rgba(0,60,34,.42)),var(--blue-tile);background-size:auto,38px 38px;border-bottom:2px solid var(--gold-l)}
 .env-names{position:absolute;left:14px;right:14px;bottom:15px;z-index:3;text-align:center}
 .env-names .orn{margin:0 auto 2px}.env-names .orn::before,.env-names .orn::after{width:44px}
-.gate-names{font-family:var(--script);font-size:40px;line-height:1.25;color:#075b35}
+.gate-invite{font-family:var(--caps);font-size:21px;letter-spacing:.28em;color:#075b35;text-transform:uppercase}
+body.urdu .gate-invite{font-family:var(--urdu);font-size:26px;letter-spacing:0;text-transform:none;line-height:1.9}
 body.urdu .gate-names{font-family:var(--urdu);font-size:31px;line-height:1.9}
 .seal{top:47%;width:70px;height:70px;background:radial-gradient(circle at 34% 28%,#fff8d9,#e7c86a 52%,#b98c1e 82%,#8a6508);color:#064b2a;border:2px solid rgba(255,248,217,.9);box-shadow:0 8px 22px rgba(0,0,0,.45),inset 0 0 0 4px rgba(138,101,8,.35);font-size:23px}
 #openBtn{background:linear-gradient(180deg,#0cab57,#005c31);border:1px solid var(--gold-l);padding:16px 48px;box-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35)}
@@ -284,7 +285,7 @@ body.urdu .salawat,body.urdu .gate-salawat,body.urdu .gate-bismillah,body.urdu .
     <div class="envelope" aria-hidden="true">
       <div class="env-body"></div><div class="env-flap"></div>
       <div class="seal">A &amp; I</div>
-      <div class="env-names"><div class="orn">✦</div><p class="gate-names" id="gateNames"></p></div>
+      <div class="env-names"><div class="orn">✦</div><p class="gate-invite" data-t="gateInvite"></p><div class="orn">✦</div></div>
     </div>
     <button id="openBtn" type="button" data-t="tapOpen"></button>
   </div>
@@ -498,7 +499,7 @@ const CONFIG = {
 /* ================= TEXTS ================= */
 const T = {
   en: {
-    gateEyebrow:"An invitation to celebrate", tapOpen:"Tap to Open",
+    gateEyebrow:"An invitation to celebrate", gateInvite:"Wedding Invitation", tapOpen:"Tap to Open",
     heroWelcome:"With the blessings of Allah, we warmly welcome you to the wedding celebration of",
     scroll:"Scroll",
     introEyebrow:"Assalam-o-Alaikum",
@@ -544,7 +545,7 @@ const T = {
     musicPlay:"Play music", musicPause:"Pause music", amp:"&", scratchCard:"date scratch card"
   },
   ur: {
-    gateEyebrow:"دعوتِ تقریبِ نکاح و شادی", tapOpen:"کھولنے کے لیے دبائیں",
+    gateEyebrow:"دعوتِ تقریبِ نکاح و شادی", gateInvite:"دعوت نامہ", tapOpen:"کھولنے کے لیے دبائیں",
     heroWelcome:"ہم ازدواجی زندگی کا آغاز کر رہے ہیں",
     scroll:"نیچے دیکھیں",
     introEyebrow:"السلام علیکم",
@@ -778,7 +779,6 @@ function applyLang(){
   const bride = lang==="ur" ? CONFIG.brideUrdu : CONFIG.bride;
   $("#groomName").textContent = groom;
   $("#brideName").textContent = bride;
-  $("#gateNames").textContent = groom + " " + t("amp") + " " + bride;
   $("#footerNames").textContent = groom + " " + t("amp") + " " + bride;
   $("#introText").textContent = t("intro");
   $("#hostsName").textContent = lang==="ur" ? CONFIG.hostsUrdu : CONFIG.hosts;
