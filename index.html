@@ -121,7 +121,7 @@ body.urdu .hero h1{font-family:var(--urdu);font-size:44px;line-height:1.9}
 .btn:active{transform:scale(.98)}
 .reveal-btn{margin-top:10px;background:none;border:none;color:var(--wine);font-family:var(--serif);font-size:16px;text-decoration:underline;cursor:pointer}
 body.urdu .reveal-btn{font-family:var(--urdu)}
-.confetti-heart{position:absolute;color:#e0708f;pointer-events:none;z-index:5;animation:confFall 2.2s ease-in forwards}
+.confetti-heart{position:absolute;color:#c9a227;pointer-events:none;z-index:5;animation:confFall 2.2s ease-in forwards}
 @keyframes confFall{to{transform:translateY(240px) rotate(300deg);opacity:0}}
 
 /* program */
@@ -167,39 +167,86 @@ body.urdu .btn{letter-spacing:0}
 .count-done{display:none;text-align:center}
 .count-done.show{display:block}
 
-/* Islamic green / blue / white accent layer */
-:root{--madani-blue:#087fc2;--madani-blue-dark:#07538a;--madani-green:#087a43}
-#gate{background:radial-gradient(ellipse at 50% 0%,rgba(8,127,194,.22),transparent 54%),linear-gradient(180deg,#004b2a,#087a43 54%,#063e27)}
-.gate-inner{color:#f8fff9}.gate-inner .eyebrow,.gate-date{color:#e7c86a}.gate-names{color:#fff}
-.env-body{background:linear-gradient(145deg,#087a43,#004b2a);border-color:rgba(231,200,106,.75)}
-.env-flap{background:linear-gradient(180deg,#087a43,#004b2a);border-color:rgba(231,200,106,.75)}
-.seal{background:radial-gradient(circle at 35% 30%,#fff8d9,#e7c86a 55%,#9a741d);color:#064b2a}
-#openBtn{background:linear-gradient(180deg,#087a43,#004b2a);color:#fff;border-color:#e7c86a}
-.hero{background:radial-gradient(90% 48% at 50% 90%,rgba(231,200,106,.24),transparent 60%),linear-gradient(180deg,#004b2a,#087a43 55%,#064b2e)}
-.hero h1{color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.28)}
-.hero .amp,.bismillah{color:#e7c86a}
-.hero .welcome,.scroll-cue{color:#f8fff9}
-.salawat{max-width:340px;margin:0 auto 14px;padding:5px 10px;font-family:var(--arabic);font-size:22px;line-height:1.9;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.18)}
-.madani-ribbon{width:min(78vw,310px);height:16px;margin:0 auto 20px;display:flex;overflow:hidden;border-radius:2px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-.madani-ribbon span{display:block;height:100%}
-.chevron-band{flex:0 0 22%;background:#fff;background-image:repeating-linear-gradient(135deg,#111 0 4px,transparent 4px 10px),repeating-linear-gradient(45deg,#111 0 4px,transparent 4px 10px)}
-.blue-pattern-band{flex:0 0 38%;background-color:#087fc2;background-image:radial-gradient(circle at 5px 5px,#fff 1.5px,transparent 2px),repeating-linear-gradient(45deg,transparent 0 7px,rgba(7,83,138,.9) 7px 9px,transparent 9px 14px),repeating-linear-gradient(-45deg,transparent 0 7px,rgba(255,255,255,.38) 7px 9px,transparent 9px 14px);background-size:12px 12px,16px 16px,16px 16px}
-.green-band{flex:1;background:#087a43}
-.count-cell{background:#f8fff9;border-color:#b8d8c7;box-shadow:0 6px 18px rgba(0,75,42,.08)}
-.count-cell b,.scratch-under .d1,.venue .vname,.card h3,.contact .cname,.host-name{color:#075b35}
-.count-cell span,.scratch-under .d2,.venue .vlabel,.card .when,.timeline time{color:#7b641b}
-.verse{background:linear-gradient(180deg,#e4f3ed,#f8fff9)}.verse .arabic{color:#075b35}.verse .ref{color:#7b641b}
-.event,.event.alt{background:linear-gradient(180deg,#f8fff9,#e4f3ed);border-top-color:#c5dfd1}
-.scratch-under{background:radial-gradient(circle at 50% 40%,#fff,#e4f3ed);border-color:#b8d8c7}
-.btn{border-color:#9a741d;color:#075b35;background:#f8fff9}.btn.primary{background:linear-gradient(180deg,#087a43,#004b2a);color:#fff;border-color:#9a741d}
-.card,.contact{background:#f8fff9;border-color:#b8d8c7;box-shadow:0 8px 24px rgba(0,75,42,.07)}
-.timeline li{border-top-color:#c5dfd1}label{color:#075b35}
-input,select,textarea{border-color:#b8d8c7;background:#fff;color:#163a2b}
-#sendBtn{background:linear-gradient(180deg,#087a43,#004b2a);border-color:#9a741d}
+
+/* ===== premium Islamic design layer ===== */
+:root{--blue:#087fc2;--blue-d:#07538a;--green:#087a43;--green-d:#004b2a;--gold-p:#c9a227}
+body{background:linear-gradient(180deg,#063e27,#0a5c36 40%,#e4f3ed)}
+#app{box-shadow:0 0 70px rgba(0,40,22,.45)}
+section{background-image:radial-gradient(circle at 1px 1px,rgba(8,122,67,.07) 1px,transparent 1.6px);background-size:26px 26px}
+.eyebrow{color:#7b641b}
+h2.script{color:#075b35}
+.orn{color:var(--gold-p);font-size:18px}
+.orn::before{background:linear-gradient(90deg,transparent,var(--gold-p))}
+.orn::after{background:linear-gradient(90deg,var(--gold-p),transparent)}
+.flag-strip{display:flex;height:26px;overflow:hidden;box-shadow:0 2px 10px rgba(0,60,35,.25)}
+.fs-chev{flex:0 0 18%;background:url("chevron.jpg") center/cover}
+.fs-blue{flex:0 0 34%;background:url("blue-pattern.jpg") center/auto 100% repeat-x}
+.fs-green{flex:1;background:linear-gradient(90deg,#087a43,#0a9a52)}
+.skyline{display:block;width:100%;height:74px;fill:rgba(0,43,24,.55)}
+/* gate */
+#gate{flex-direction:column;background:radial-gradient(ellipse at 50% -10%,rgba(8,127,194,.35),transparent 55%),radial-gradient(ellipse at 50% 110%,rgba(201,162,39,.28),transparent 55%),linear-gradient(180deg,#003d22,#087a43 58%,#063e27)}
+#gate .flag-strip{position:absolute;top:0;left:0;right:0}
+#gate .skyline{position:absolute;bottom:0;left:0;right:0;height:96px;fill:rgba(0,32,18,.65)}
+.gate-inner{position:relative;z-index:2;padding-top:44px}
+.gate-salawat{font-family:var(--arabic);font-size:21px;line-height:2;color:#fff;margin:4px 0 18px;text-shadow:0 2px 10px rgba(0,0,0,.3)}
+.gate-names{font-size:60px;text-shadow:0 4px 26px rgba(0,0,0,.4)}
+body.urdu .gate-names{font-family:var(--urdu);font-size:40px;line-height:1.9}
+.envelope{filter:drop-shadow(0 22px 34px rgba(0,0,0,.45))}
+.env-body{background:linear-gradient(150deg,#0a8a4c,#004b2a);border:1px solid rgba(231,200,106,.85)}
+.env-body::after{background:linear-gradient(115deg,transparent 49.6%,rgba(231,200,106,.5) 50%,transparent 50.4%),linear-gradient(-115deg,transparent 49.6%,rgba(231,200,106,.5) 50%,transparent 50.4%)}
+.env-flap{background:url("blue-pattern.jpg") center/cover,linear-gradient(180deg,#087a43,#004b2a);background-blend-mode:multiply;border-bottom:2px solid #e7c86a}
+.seal{background:radial-gradient(circle at 35% 30%,#fff8d9,#e7c86a 55%,#9a741d);color:#064b2a;border:2px solid rgba(255,248,217,.8)}
+#openBtn{background:linear-gradient(180deg,#0a8a4c,#004b2a);border:1px solid #e7c86a;padding:16px 46px}
+.burst-heart{color:#e7c86a}
+.petal{background:radial-gradient(circle at 30% 30%,#bfe6cf,#3da56b);opacity:.55}
+/* hero */
+.hero{padding:56px 28px 0;background:radial-gradient(90% 42% at 50% 96%,rgba(231,200,106,.30),transparent 62%),radial-gradient(ellipse at 50% -8%,rgba(8,127,194,.38),transparent 55%),linear-gradient(180deg,#003d22,#087a43 56%,#075b35)}
+.hero::before{inset:14px;border:1px solid rgba(231,200,106,.55);border-radius:230px 230px 16px 16px}
+.hero::after{content:"";position:absolute;inset:22px;border:1px solid rgba(231,200,106,.28);border-radius:220px 220px 12px 12px;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.bismillah{color:#e7c86a;margin-bottom:6px}
+.salawat{max-width:360px;margin:0 auto 14px;font-size:23px;line-height:2.05;color:#fff}
+.madani-ribbon{display:flex;width:min(78vw,310px);height:22px;border:1px solid rgba(231,200,106,.7);border-radius:3px;margin-bottom:18px}
+.madani-ribbon span{display:block;height:100%}.chevron-band{flex:0 0 22%;background:url("chevron.jpg") center/cover}.green-band{flex:1;background:linear-gradient(90deg,#087a43,#0a9a52)}
+.blue-pattern-band{flex:0 0 38%;background:url("blue-pattern.jpg") center/auto 100% repeat-x}
+.dome-arch{width:min(52vw,198px);aspect-ratio:215/245;object-fit:cover;object-position:center 18%;border-radius:130px 130px 14px 14px;border:3px solid #e7c86a;outline:1px solid rgba(231,200,106,.5);outline-offset:6px;box-shadow:0 20px 44px rgba(0,0,0,.45);margin:4px auto 20px;display:block}
+.hero .welcome{color:#f8fff9}
+.hero h1{font-size:60px;line-height:1.1}
+.scroll-cue{position:static;transform:none;margin:26px auto 18px;color:#f8fff9}
+.hero .skyline{width:calc(100% + 56px);margin:0 -28px;height:64px;fill:rgba(0,36,20,.6)}
+/* sections */
+#intro{background-color:#f8fff9}
+#countdown{background-color:#e4f3ed!important}
+.count-cell{border-radius:44px 44px 16px 16px;border:1px solid #b8d8c7;border-top:3px solid var(--gold-p)}
+.count-cell b{color:#075b35}.count-cell span{color:#7b641b}
+.verse{background:linear-gradient(180deg,#eaf6ef,#f8fff9)}
+.verse .arabic{color:#075b35}
+.verse-frame{border:1px solid rgba(201,162,39,.65);border-radius:150px 150px 20px 20px;padding:34px 18px 26px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 6px rgba(228,243,237,.8),0 14px 34px rgba(0,75,42,.10)}
+.event,.event.alt{background-color:#f8fff9;padding-top:0}
+.event.alt{background-color:#eef7f1}
+.event .flag-strip{margin:0 -28px 44px}
+.scratch-under{border-radius:120px 120px 24px 24px;border:1px solid #b8d8c7;background:radial-gradient(circle at 50% 32%,#fff,#e4f3ed)}
+.scratch-wrap canvas{border-radius:120px 120px 24px 24px}
+.scratch-under .d1{color:#075b35}.scratch-under .d2{color:#7b641b}
+.btn{border-color:#9a741d;color:#075b35;background:#fff}
+.btn.primary{background:linear-gradient(180deg,#0a8a4c,#004b2a);color:#fff;border-color:#9a741d}
+.card{border-radius:110px 110px 22px 22px;border:1px solid #b8d8c7;border-top:3px solid var(--gold-p);background:linear-gradient(180deg,#fff,#f2faf5);padding-top:40px}
+.card h3,.contact .cname,.host-name{color:#075b35}
+.card .when,.timeline time{color:#7b641b}
+.contact{border-radius:80px 80px 18px 18px;border:1px solid #b8d8c7;background:linear-gradient(180deg,#fff,#f2faf5);padding-top:30px}
+#hosts{background-color:#e4f3ed!important}
 #rsvp{background:linear-gradient(180deg,#e4f3ed,#f8fff9)!important}
-footer{background:linear-gradient(180deg,#f8fff9,#e4f3ed);border-top:1px solid rgba(8,122,67,.18)}
+input,select,textarea{border-color:#a9cdb8;border-radius:16px}
+input:focus,select:focus,textarea:focus{border-color:var(--green);outline:2px solid rgba(8,122,67,.35)}
+#sendBtn{background:linear-gradient(180deg,#0a8a4c,#004b2a);border-color:#9a741d}
+label{color:#075b35}
+footer{background:linear-gradient(180deg,#f8fff9,#dff0e6);padding:0 28px 0;overflow:hidden}
+footer .flag-strip{margin:0 -28px 48px}
 footer .script{color:#075b35}footer .fdate{color:#7b641b}
-@media(max-width:380px){.salawat{font-size:19px}.madani-ribbon{width:min(82vw,280px)}}
+footer .skyline{width:calc(100% + 56px);margin:34px -28px 0;height:70px;fill:#075b35}
+.float-btn{border-color:rgba(201,162,39,.7);color:#075b35;background:rgba(248,255,249,.95)}
+body.urdu .salawat,body.urdu .gate-salawat,body.urdu .bismillah{font-family:var(--arabic);font-style:normal}
+@media(max-width:380px){.salawat{font-size:20px}.hero h1{font-size:58px}.dome-arch{width:min(54vw,190px)}}
 
 </style>
 </head>
@@ -211,8 +258,10 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
 <button id="langBtn" class="float-btn" type="button" aria-label="Switch language to Urdu">اردو</button>
 
 <div id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+  <div class="flag-strip" aria-hidden="true"><span class="fs-chev"></span><span class="fs-blue"></span><span class="fs-green"></span></div>
   <div class="gate-inner">
     <p class="eyebrow" data-t="gateEyebrow"></p>
+    <p class="gate-salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ</p>
     <p class="gate-names" id="gateNames"></p>
     <div class="envelope" aria-hidden="true">
       <div class="env-body"></div><div class="env-flap"></div>
@@ -220,19 +269,22 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
     </div>
     <button id="openBtn" type="button" data-t="tapOpen"></button>
   </div>
+  <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
 </div>
 
 <main id="app">
   <header class="hero">
     <div class="lanterns" aria-hidden="true"><span>✦</span><span>☾</span><span>✦</span></div>
     <p class="bismillah" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-    <p class="salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ</p>
+    <p class="salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ<br>وَعَلَىٰ آلِكَ وَأَصْحَابِكَ يَا حَبِيبَ اللّٰهِ</p>
     <div class="madani-ribbon" aria-hidden="true"><span class="chevron-band"></span><span class="blue-pattern-band"></span><span class="green-band"></span></div>
+    <img class="dome-arch" src="dome.jpg" alt="" aria-hidden="true">
     <p class="welcome" data-t="heroWelcome"></p>
     <h1 id="groomName"></h1>
     <p class="amp" aria-hidden="true" data-t="amp"></p>
     <h1 id="brideName"></h1>
     <a class="scroll-cue" href="#countdown"><span data-t="scroll"></span><span class="arrow" aria-hidden="true">⌄</span></a>
+    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
   </header>
 
   <section id="intro" class="reveal">
@@ -243,7 +295,7 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
   <section id="countdown" class="reveal" style="background:var(--blush)">
     <p class="eyebrow" data-t="countEyebrow"></p>
     <h2 class="script" data-t="countTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <div class="count-grid" role="timer" aria-label="Countdown to the Baraat">
       <div class="count-cell"><b id="cdD">0</b><span data-t="days"></span></div>
       <div class="count-cell"><b id="cdH">0</b><span data-t="hours"></span></div>
@@ -255,9 +307,11 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
   </section>
 
   <section class="verse reveal">
+    <div class="verse-frame">
     <p class="arabic" lang="ar">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
     <p class="trans" data-t="verseTrans"></p>
     <p class="ref" data-t="verseRef"></p>
+    </div>
   </section>
 
   <div id="eventSections"></div>
@@ -265,14 +319,14 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
   <section id="program" class="reveal">
     <p class="eyebrow" data-t="progEyebrow"></p>
     <h2 class="script" data-t="progTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <div id="programCards"></div>
   </section>
 
   <section id="hosts" class="reveal" style="background:var(--blush)">
     <p class="eyebrow" data-t="hostsEyebrow"></p>
     <h2 class="script" data-t="hostsTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <p class="host-name" id="hostsName"></p>
     <p class="lead" data-t="hostsText"></p>
     <div id="contactCards"></div>
@@ -281,17 +335,17 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
   <section id="notes" class="reveal">
     <p class="eyebrow" data-t="notesEyebrow"></p>
     <h2 class="script" data-t="giftsTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <p class="lead" data-t="giftsText"></p>
     <h2 class="script" style="margin-top:44px" data-t="transTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <p class="lead" data-t="transText"></p>
   </section>
 
   <section id="rsvp" class="reveal" style="background:linear-gradient(180deg,var(--blush),var(--ivory))">
     <p class="eyebrow" data-t="rsvpEyebrow"></p>
     <h2 class="script" data-t="rsvpTitle"></h2>
-    <div class="orn" aria-hidden="true">♥</div>
+    <div class="orn" aria-hidden="true">✦</div>
     <p class="lead" data-t="rsvpText"></p>
     <form id="rsvpForm" novalidate>
       <div class="field">
@@ -331,10 +385,12 @@ footer .script{color:#075b35}footer .fdate{color:#7b641b}
   </section>
 
   <footer>
+    <div class="flag-strip" aria-hidden="true"><span class="fs-chev"></span><span class="fs-blue"></span><span class="fs-green"></span></div>
     <p class="lead" data-t="footerText"></p>
     <p class="script" id="footerNames"></p>
     <p class="fdate">19 · 12 · 2026</p>
     <p class="eyebrow" data-t="footerThanks"></p>
+    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
   </footer>
 </main>
 
@@ -514,9 +570,10 @@ function buildEvents(){
     const v = venueText(ev);
     const date = lang==="ur" ? ev.dateUrdu : ev.dateLabel;
     return `<section class="event ${i%2?"alt":""} reveal" id="ev-${ev.id}">
+      <div class="flag-strip" aria-hidden="true"><span class="fs-chev"></span><span class="fs-blue"></span><span class="fs-green"></span></div>
       <p class="eyebrow">${esc(t("scratchEyebrow"))}</p>
       <h2 class="script">${esc(t(ev.titleKey))}</h2>
-      <div class="orn" aria-hidden="true">♥</div>
+      <div class="orn" aria-hidden="true">✦</div>
       <p class="lead">${esc(t("youreInvited"))}</p>
       <div class="scratch-wrap" data-scratch="${ev.id}">
         <div class="scratch-under">
@@ -602,8 +659,8 @@ function initScratch(){
     canvas.width = w*dpr; canvas.height = h*dpr;
     const ctx = canvas.getContext("2d"); ctx.scale(dpr,dpr);
     const grad = ctx.createLinearGradient(0,0,w,h);
-    const hc=window.__heart||["#e88ca2","#d95f83","#b83a5e"]; grad.addColorStop(0,hc[0]); grad.addColorStop(.5,hc[1]); grad.addColorStop(1,hc[2]);
-    ctx.fillStyle = (window.__heartBg||"#f6d9df"); ctx.fillRect(0,0,w,h);
+    const hc=window.__heart||["#2fae6b","#087a43","#004b2a"]; grad.addColorStop(0,hc[0]); grad.addColorStop(.5,hc[1]); grad.addColorStop(1,hc[2]);
+    ctx.fillStyle = (window.__heartBg||"#e4f3ed"); ctx.fillRect(0,0,w,h);
     heartPath(ctx,w,h); ctx.fillStyle = grad; ctx.fill();
     ctx.strokeStyle = "rgba(195,154,59,.8)"; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "rgba(255,255,255,.85)";
