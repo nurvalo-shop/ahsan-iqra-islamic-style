@@ -168,86 +168,104 @@ body.urdu .btn{letter-spacing:0}
 .count-done.show{display:block}
 
 
-/* ===== premium Islamic design layer ===== */
-:root{--blue:#087fc2;--blue-d:#07538a;--green:#087a43;--green-d:#004b2a;--gold-p:#c9a227}
-body{background:linear-gradient(180deg,#063e27,#0a5c36 40%,#e4f3ed)}
-#app{box-shadow:0 0 70px rgba(0,40,22,.45)}
-section{background-image:radial-gradient(circle at 1px 1px,rgba(8,122,67,.07) 1px,transparent 1.6px);background-size:26px 26px}
-.eyebrow{color:#7b641b}
-h2.script{color:#075b35}
-.orn{color:var(--gold-p);font-size:18px}
+/* ===== Islamic design v2 — every motif drawn in code (CSS/SVG), no images ===== */
+:root{--blue:#087fc2;--blue-d:#07538a;--green:#087a43;--green-d:#004b2a;--green-x:#00301b;--gold-p:#c9a227;--gold-l:#e7c86a;--cream:#fffaf0;--ivory2:#f6fbf7;
+--blue-tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%23087fc2'/%3E%3Cpath d='M22 1 43 22 22 43 1 22Z' fill='none' stroke='%2307538a' stroke-width='2.4'/%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.7'%3E%3Crect x='13.5' y='13.5' width='17' height='17'/%3E%3Crect x='13.5' y='13.5' width='17' height='17' transform='rotate(45 22 22)'/%3E%3C/g%3E%3Cpath d='M22 15.5 28.5 22 22 28.5 15.5 22Z' fill='%23e7c86a'/%3E%3Ccircle cx='22' cy='22' r='3' fill='%23e86a17'/%3E%3Cg fill='%23ffffff'%3E%3Ccircle cx='1' cy='1' r='2.2'/%3E%3Ccircle cx='43' cy='1' r='2.2'/%3E%3Ccircle cx='1' cy='43' r='2.2'/%3E%3Ccircle cx='43' cy='43' r='2.2'/%3E%3C/g%3E%3C/svg%3E");--lattice:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23087a43' stroke-opacity='.13' stroke-width='1.2'%3E%3Crect x='16' y='16' width='28' height='28'/%3E%3Crect x='16' y='16' width='28' height='28' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E");--lattice-d:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.2'%3E%3Crect x='16' y='16' width='28' height='28'/%3E%3Crect x='16' y='16' width='28' height='28' transform='rotate(45 30 30)'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3C/g%3E%3C/svg%3E")}
+body{background:linear-gradient(180deg,#063e27,#0a5c36 40%,#dcefe2)}
+#app{box-shadow:0 0 80px rgba(0,35,18,.55)}
+section{background-image:var(--lattice);background-size:60px 60px}
+.eyebrow{color:#7b641b}h2.script{color:#075b35}
+.orn{color:var(--gold-p);font-size:17px}
 .orn::before{background:linear-gradient(90deg,transparent,var(--gold-p))}
 .orn::after{background:linear-gradient(90deg,var(--gold-p),transparent)}
-.flag-strip{display:flex;height:26px;overflow:hidden;box-shadow:0 2px 10px rgba(0,60,35,.25)}
-.fs-chev{flex:0 0 18%;background:url("chevron.jpg") center/cover}
-.fs-blue{flex:0 0 34%;background:url("blue-pattern.jpg") center/auto 100% repeat-x}
-.fs-green{flex:1;background:linear-gradient(90deg,#087a43,#0a9a52)}
-.skyline{display:block;width:100%;height:74px;fill:rgba(0,43,24,.55)}
-/* gate */
-#gate{flex-direction:column;background:radial-gradient(ellipse at 50% -10%,rgba(8,127,194,.35),transparent 55%),radial-gradient(ellipse at 50% 110%,rgba(201,162,39,.28),transparent 55%),linear-gradient(180deg,#003d22,#087a43 58%,#063e27)}
-#gate .flag-strip{position:absolute;top:0;left:0;right:0}
-#gate .skyline{position:absolute;bottom:0;left:0;right:0;height:96px;fill:rgba(0,32,18,.65)}
-.gate-inner{position:relative;z-index:2;padding-top:44px}
-.gate-salawat{font-family:var(--arabic);font-size:21px;line-height:2;color:#fff;margin:4px 0 18px;text-shadow:0 2px 10px rgba(0,0,0,.3)}
-.gate-names{font-size:60px;text-shadow:0 4px 26px rgba(0,0,0,.4)}
-body.urdu .gate-names{font-family:var(--urdu);font-size:40px;line-height:1.9}
-.envelope{filter:drop-shadow(0 22px 34px rgba(0,0,0,.45))}
-.env-body{background:linear-gradient(150deg,#0a8a4c,#004b2a);border:1px solid rgba(231,200,106,.85)}
-.env-body::after{background:linear-gradient(115deg,transparent 49.6%,rgba(231,200,106,.5) 50%,transparent 50.4%),linear-gradient(-115deg,transparent 49.6%,rgba(231,200,106,.5) 50%,transparent 50.4%)}
-.env-flap{background:url("blue-pattern.jpg") center/cover,linear-gradient(180deg,#087a43,#004b2a);background-blend-mode:multiply;border-bottom:2px solid #e7c86a}
-.seal{background:radial-gradient(circle at 35% 30%,#fff8d9,#e7c86a 55%,#9a741d);color:#064b2a;border:2px solid rgba(255,248,217,.8)}
-#openBtn{background:linear-gradient(180deg,#0a8a4c,#004b2a);border:1px solid #e7c86a;padding:16px 46px}
-.burst-heart{color:#e7c86a}
-.petal{background:radial-gradient(circle at 30% 30%,#bfe6cf,#3da56b);opacity:.55}
-/* hero */
-.hero{padding:56px 28px 0;background:radial-gradient(90% 42% at 50% 96%,rgba(231,200,106,.30),transparent 62%),radial-gradient(ellipse at 50% -8%,rgba(8,127,194,.38),transparent 55%),linear-gradient(180deg,#003d22,#087a43 56%,#075b35)}
+/* coded flag ribbon: chevron + blue tile + green */
+.flag-strip{display:flex;height:30px;overflow:hidden;box-shadow:0 3px 12px rgba(0,45,25,.35);border-bottom:2px solid var(--gold-p)}
+.fs-chev,.chevron-band{background-color:#fff;background-image:linear-gradient(135deg,#141414 25%,transparent 25%),linear-gradient(225deg,#141414 25%,transparent 25%),linear-gradient(45deg,#141414 25%,transparent 25%),linear-gradient(315deg,#141414 25%,#fff 25%);background-position:9px 0,9px 0,0 0,0 0;background-size:18px 18px}
+.fs-chev{flex:0 0 18%}
+.fs-blue,.blue-pattern-band{background-image:var(--blue-tile);background-size:30px 30px}
+.fs-blue{flex:0 0 34%}
+.fs-green,.green-band{flex:1;background:linear-gradient(90deg,#087a43,#0cab57 60%,#087a43)}
+.skyline{display:block;width:100%;height:74px}
+/* Arabic text — always Amiri */
+.bismillah,.salawat,.gate-salawat,.verse .arabic{font-family:"Amiri",serif;letter-spacing:0;font-style:normal}
+/* ---- gate ---- */
+#gate{flex-direction:column;background:var(--lattice-d),radial-gradient(ellipse at 50% -12%,rgba(8,127,194,.45),transparent 56%),radial-gradient(ellipse at 50% 112%,rgba(201,162,39,.34),transparent 56%),linear-gradient(180deg,#002e1a,#087a43 55%,#043d24);background-size:60px 60px,auto,auto,auto}
+#gate::before{content:"";position:absolute;inset:44px 14px 14px;border:1px solid rgba(231,200,106,.5);border-radius:230px 230px 16px 16px;pointer-events:none}
+#gate::after{content:"";position:absolute;inset:52px 22px 22px;border:1px solid rgba(231,200,106,.25);border-radius:220px 220px 12px 12px;pointer-events:none}
+#gate .flag-strip{position:absolute;top:0;left:0;right:0;z-index:3}
+#gate .skyline{position:absolute;bottom:0;left:0;right:0;height:92px;z-index:1}
+.gate-inner{position:relative;z-index:2;padding:58px 24px 96px;width:min(94vw,430px)}
+.gate-inner .eyebrow{color:var(--gold-l);margin-bottom:2px}
+.gate-bismillah{font-family:"Amiri",serif;font-size:29px;line-height:1.9;color:var(--gold-l);letter-spacing:0;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+.gate-salawat{font-size:22px;line-height:2;color:#fff;margin:0 0 20px;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.envelope{width:min(88vw,362px);height:258px;margin:0 auto 24px;filter:drop-shadow(0 26px 38px rgba(0,0,0,.5))}
+.env-body{background:var(--lattice),linear-gradient(160deg,#fffdf6,#fdf3dc 55%,#f7e8c4);background-size:60px 60px,auto;border:1px solid var(--gold-p);border-radius:12px}
+.env-body::before{content:"";position:absolute;inset:9px;border:1px solid rgba(201,162,39,.75);border-radius:8px;background:none;z-index:1}
+.env-body::after{background:linear-gradient(115deg,transparent 49.7%,rgba(201,162,39,.4) 50%,transparent 50.3%),linear-gradient(-115deg,transparent 49.7%,rgba(201,162,39,.4) 50%,transparent 50.3%)}
+.env-flap{height:47%;background-image:linear-gradient(180deg,rgba(0,60,34,.12),rgba(0,60,34,.42)),var(--blue-tile);background-size:auto,38px 38px;border-bottom:2px solid var(--gold-l)}
+.env-names{position:absolute;left:14px;right:14px;bottom:15px;z-index:3;text-align:center}
+.env-names .orn{margin:0 auto 2px}.env-names .orn::before,.env-names .orn::after{width:44px}
+.gate-names{font-family:var(--script);font-size:40px;line-height:1.25;color:#075b35}
+body.urdu .gate-names{font-family:var(--urdu);font-size:31px;line-height:1.9}
+.seal{top:47%;width:70px;height:70px;background:radial-gradient(circle at 34% 28%,#fff8d9,#e7c86a 52%,#b98c1e 82%,#8a6508);color:#064b2a;border:2px solid rgba(255,248,217,.9);box-shadow:0 8px 22px rgba(0,0,0,.45),inset 0 0 0 4px rgba(138,101,8,.35);font-size:23px}
+#openBtn{background:linear-gradient(180deg,#0cab57,#005c31);border:1px solid var(--gold-l);padding:16px 48px;box-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+.burst-heart{color:var(--gold-l)}
+.petal{background:radial-gradient(circle at 30% 30%,#cdeeda,#2f9e63);opacity:.5}
+/* ---- hero ---- */
+.hero{position:relative;overflow:hidden;padding:34px 28px 0;background:var(--lattice-d),radial-gradient(90% 40% at 50% 98%,rgba(231,200,106,.32),transparent 62%),radial-gradient(ellipse at 50% -10%,rgba(8,127,194,.5),transparent 56%),linear-gradient(180deg,#002e1a,#087a43 54%,#065c34);background-size:60px 60px,auto,auto,auto}
 .hero::before{inset:14px;border:1px solid rgba(231,200,106,.55);border-radius:230px 230px 16px 16px}
-.hero::after{content:"";position:absolute;inset:22px;border:1px solid rgba(231,200,106,.28);border-radius:220px 220px 12px 12px;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:22px;border:1px solid rgba(231,200,106,.26);border-radius:220px 220px 12px 12px;pointer-events:none}
 .hero>*{position:relative;z-index:1}
-.bismillah{color:#e7c86a;margin-bottom:6px}
-.salawat{max-width:360px;margin:0 auto 14px;font-size:23px;line-height:2.05;color:#fff}
-.madani-ribbon{display:flex;width:min(78vw,310px);height:22px;border:1px solid rgba(231,200,106,.7);border-radius:3px;margin-bottom:18px}
-.madani-ribbon span{display:block;height:100%}.chevron-band{flex:0 0 22%;background:url("chevron.jpg") center/cover}.green-band{flex:1;background:linear-gradient(90deg,#087a43,#0a9a52)}
-.blue-pattern-band{flex:0 0 38%;background:url("blue-pattern.jpg") center/auto 100% repeat-x}
-.dome-arch{width:min(52vw,198px);aspect-ratio:215/245;object-fit:cover;object-position:center 18%;border-radius:130px 130px 14px 14px;border:3px solid #e7c86a;outline:1px solid rgba(231,200,106,.5);outline-offset:6px;box-shadow:0 20px 44px rgba(0,0,0,.45);margin:4px auto 20px;display:block}
-.hero .welcome{color:#f8fff9}
-.hero h1{font-size:60px;line-height:1.1}
-.scroll-cue{position:static;transform:none;margin:26px auto 18px;color:#f8fff9}
-.hero .skyline{width:calc(100% + 56px);margin:0 -28px;height:64px;fill:rgba(0,36,20,.6)}
-/* sections */
-#intro{background-color:#f8fff9}
-#countdown{background-color:#e4f3ed!important}
-.count-cell{border-radius:44px 44px 16px 16px;border:1px solid #b8d8c7;border-top:3px solid var(--gold-p)}
+.lanterns{gap:74px;margin-bottom:2px}
+.lanterns svg{width:34px;height:64px;filter:drop-shadow(0 0 12px rgba(231,200,106,.65))}
+.bismillah{font-size:36px;color:var(--gold-l);margin-bottom:0;line-height:1.95;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.salawat{max-width:370px;margin:2px auto 16px;font-size:25px;line-height:2.05;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.madani-ribbon{display:flex;width:min(80vw,318px);height:26px;border:1px solid var(--gold-l);border-radius:3px;margin:0 auto 20px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.madani-ribbon span{display:block;height:100%}.chevron-band{flex:0 0 20%}.blue-pattern-band{flex:0 0 36%}
+.dome-frame{width:min(74vw,300px);margin:2px auto 22px;padding:10px;border:1px solid rgba(231,200,106,.8);border-radius:170px 170px 18px 18px;background:rgba(0,40,22,.28);box-shadow:0 24px 50px rgba(0,0,0,.45),inset 0 0 0 1px rgba(231,200,106,.3)}
+.dome-frame .dome-inner{border-radius:160px 160px 12px 12px;overflow:hidden;background:linear-gradient(180deg,#bfe6f7 0%,#e8f6fd 42%,#fdf3dc 78%,#f7e8c4);border:2px solid var(--gold-l)}
+.dome-svg{display:block;width:100%;height:auto}
+.hero .welcome{color:#f8fff9;text-align:center}
+.hero h1{font-size:62px;line-height:1.12}
+.scroll-cue{position:static;transform:none;margin:24px auto 16px;color:#f8fff9}
+.hero .skyline{width:calc(100% + 56px);margin:0 -28px;height:62px}
+/* ---- sections ---- */
+#intro{background-color:var(--cream)}
+#countdown{background:var(--lattice-d),linear-gradient(180deg,#065c34,#003d22)!important;background-size:60px 60px,auto}
+#countdown h2.script{color:#fff}#countdown .eyebrow{color:var(--gold-l)}#countdown .lead{color:#eaf7ee}
+.count-cell{background:linear-gradient(180deg,#fffdf6,#fdf3dc);border:1px solid var(--gold-p);border-top:3px solid var(--gold-p);border-radius:46px 46px 16px 16px;box-shadow:0 12px 26px rgba(0,0,0,.3)}
 .count-cell b{color:#075b35}.count-cell span{color:#7b641b}
-.verse{background:linear-gradient(180deg,#eaf6ef,#f8fff9)}
+.verse{background:var(--lattice),linear-gradient(180deg,#e6f3fb,#f4fbff);background-size:60px 60px,auto}
+.verse-frame{border:1px solid rgba(201,162,39,.8);border-radius:160px 160px 22px 22px;padding:38px 20px 28px;background:rgba(255,255,255,.78);box-shadow:inset 0 0 0 6px rgba(230,243,251,.9),0 16px 36px rgba(7,83,138,.14)}
 .verse .arabic{color:#075b35}
-.verse-frame{border:1px solid rgba(201,162,39,.65);border-radius:150px 150px 20px 20px;padding:34px 18px 26px;background:rgba(255,255,255,.65);box-shadow:inset 0 0 0 6px rgba(228,243,237,.8),0 14px 34px rgba(0,75,42,.10)}
-.event,.event.alt{background-color:#f8fff9;padding-top:0}
-.event.alt{background-color:#eef7f1}
-.event .flag-strip{margin:0 -28px 44px}
-.scratch-under{border-radius:120px 120px 24px 24px;border:1px solid #b8d8c7;background:radial-gradient(circle at 50% 32%,#fff,#e4f3ed)}
-.scratch-wrap canvas{border-radius:120px 120px 24px 24px}
+.event,.event.alt{background-color:var(--ivory2);padding-top:0}
+.event.alt{background-color:#eef6fb}
+.event .flag-strip{margin:0 -28px 46px}
+.scratch-under{border-radius:130px 130px 24px 24px;border:1px solid var(--gold-p);background:var(--lattice),radial-gradient(circle at 50% 30%,#fffdf6,#fdf3dc);background-size:60px 60px,auto;box-shadow:inset 0 0 0 5px rgba(255,255,255,.7)}
+.scratch-wrap canvas{border-radius:130px 130px 24px 24px}
 .scratch-under .d1{color:#075b35}.scratch-under .d2{color:#7b641b}
-.btn{border-color:#9a741d;color:#075b35;background:#fff}
-.btn.primary{background:linear-gradient(180deg,#0a8a4c,#004b2a);color:#fff;border-color:#9a741d}
-.card{border-radius:110px 110px 22px 22px;border:1px solid #b8d8c7;border-top:3px solid var(--gold-p);background:linear-gradient(180deg,#fff,#f2faf5);padding-top:40px}
+.btn{border-color:#9a741d;color:#075b35;background:#fffdf6;box-shadow:0 6px 16px rgba(0,75,42,.12)}
+.btn.primary{background:linear-gradient(180deg,#0cab57,#005c31);color:#fff;border-color:var(--gold-p)}
+#program{background-color:var(--cream)}
+.card{border-radius:120px 120px 22px 22px;border:1px solid #cfe3d4;border-top:3px solid var(--gold-p);background:linear-gradient(180deg,#fff,#f2faf5);padding-top:44px;box-shadow:0 14px 32px rgba(0,75,42,.12)}
 .card h3,.contact .cname,.host-name{color:#075b35}
 .card .when,.timeline time{color:#7b641b}
-.contact{border-radius:80px 80px 18px 18px;border:1px solid #b8d8c7;background:linear-gradient(180deg,#fff,#f2faf5);padding-top:30px}
-#hosts{background-color:#e4f3ed!important}
-#rsvp{background:linear-gradient(180deg,#e4f3ed,#f8fff9)!important}
-input,select,textarea{border-color:#a9cdb8;border-radius:16px}
+#hosts{background:var(--lattice-d),linear-gradient(180deg,#074a7d,#043d24)!important;background-size:60px 60px,auto}
+#hosts h2.script{color:#fff}#hosts .eyebrow{color:var(--gold-l)}#hosts .lead{color:#eaf7ee}#hosts .host-name{color:var(--gold-l)}
+.contact{border-radius:64px 64px 18px 18px;border:1px solid var(--gold-p);background:linear-gradient(180deg,#fffdf6,#fdf3dc);padding-top:34px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+#notes{background-color:var(--ivory2)}
+#rsvp{background:var(--lattice),linear-gradient(180deg,#e6f3fb,#f8fff9)!important;background-size:60px 60px,auto}
+input,select,textarea{border-color:#a9cdb8;border-radius:16px;background:#fffdf6}
 input:focus,select:focus,textarea:focus{border-color:var(--green);outline:2px solid rgba(8,122,67,.35)}
-#sendBtn{background:linear-gradient(180deg,#0a8a4c,#004b2a);border-color:#9a741d}
+#sendBtn{background:linear-gradient(180deg,#0cab57,#005c31);border-color:var(--gold-p)}
 label{color:#075b35}
-footer{background:linear-gradient(180deg,#f8fff9,#dff0e6);padding:0 28px 0;overflow:hidden}
-footer .flag-strip{margin:0 -28px 48px}
-footer .script{color:#075b35}footer .fdate{color:#7b641b}
-footer .skyline{width:calc(100% + 56px);margin:34px -28px 0;height:70px;fill:#075b35}
-.float-btn{border-color:rgba(201,162,39,.7);color:#075b35;background:rgba(248,255,249,.95)}
-body.urdu .salawat,body.urdu .gate-salawat,body.urdu .bismillah{font-family:var(--arabic);font-style:normal}
-@media(max-width:380px){.salawat{font-size:20px}.hero h1{font-size:58px}.dome-arch{width:min(54vw,190px)}}
-
+footer{background:var(--lattice-d),linear-gradient(180deg,#065c34,#002e1a);background-size:60px 60px,auto;padding:0 28px 0;overflow:hidden}
+footer .flag-strip{margin:0 -28px 50px}
+footer .lead{color:#eaf7ee}footer .script{color:#fff}footer .fdate{color:var(--gold-l)}footer .eyebrow{color:var(--gold-l)}
+footer .skyline{width:calc(100% + 56px);margin:36px -28px 0;height:70px}
+.float-btn{border-color:rgba(201,162,39,.8);color:#075b35;background:rgba(255,250,240,.96)}
+body.urdu .salawat,body.urdu .gate-salawat,body.urdu .gate-bismillah,body.urdu .bismillah,body.urdu .verse .arabic{font-family:"Amiri",serif;font-style:normal;letter-spacing:0}
+@media(max-width:380px){.salawat{font-size:22px}.hero h1{font-size:56px}.gate-names{font-size:38px}.envelope{height:242px}}
 </style>
 </head>
 <body class="locked">
@@ -261,30 +279,63 @@ body.urdu .salawat,body.urdu .gate-salawat,body.urdu .bismillah{font-family:var(
   <div class="flag-strip" aria-hidden="true"><span class="fs-chev"></span><span class="fs-blue"></span><span class="fs-green"></span></div>
   <div class="gate-inner">
     <p class="eyebrow" data-t="gateEyebrow"></p>
+    <p class="gate-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
     <p class="gate-salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ</p>
-    <p class="gate-names" id="gateNames"></p>
     <div class="envelope" aria-hidden="true">
       <div class="env-body"></div><div class="env-flap"></div>
       <div class="seal">A &amp; I</div>
+      <div class="env-names"><div class="orn">✦</div><p class="gate-names" id="gateNames"></p></div>
     </div>
     <button id="openBtn" type="button" data-t="tapOpen"></button>
   </div>
-  <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
+  <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path fill="rgba(231,200,106,.16)" d="M0 120 V96 h40 V74 h10 V96 h30 V88 q16-28 32 0 v8 h34 V80 h8 l4-24 4 24 h8 v16 h26 q6-42 32-56 q4-15 13-21 l3-17 3 17 q9 6 13 21 q26 14 32 56 h26 V80 h8 l4-24 4 24 h8 v16 h34 v-8 q16-28 32 0 v8 h30 V74 h10 v22 h40 v24 Z"/><path fill="rgba(0,26,14,.78)" d="M0 120 V100 h46 V80 h10 V100 h34 V92 q15-25 30 0 v8 h36 V84 h8 l4-22 4 22 h8 v16 h24 q7-38 31-51 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 13 31 51 h24 V84 h8 l4-22 4 22 h8 v16 h36 v-8 q15-25 30 0 v8 h34 V80 h10 v20 h46 v20 Z"/></svg>
 </div>
 
 <main id="app">
   <header class="hero">
-    <div class="lanterns" aria-hidden="true"><span>✦</span><span>☾</span><span>✦</span></div>
+    <div class="lanterns" aria-hidden="true"><svg viewBox="0 0 40 76" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="14" stroke="#e7c86a" stroke-width="1.6"/><circle cx="20" cy="17" r="3" fill="none" stroke="#e7c86a" stroke-width="1.6"/><path d="M12 24 h16 l3 8 v22 l-4 8 h-14 l-4-8 v-22 Z" fill="rgba(231,200,106,.16)" stroke="#e7c86a" stroke-width="1.8"/><path d="M9 32 h22 M9 54 h22 M20 24 v38 M13 26 v34 M27 26 v34" stroke="#e7c86a" stroke-width="1.1" fill="none"/><circle cx="20" cy="43" r="5" fill="#ffe9a8"/><path d="M16 62 h8 l-2 6 h-4 Z" fill="#e7c86a"/></svg><svg viewBox="0 0 40 76" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="14" stroke="#e7c86a" stroke-width="1.6"/><circle cx="20" cy="17" r="3" fill="none" stroke="#e7c86a" stroke-width="1.6"/><path d="M12 24 h16 l3 8 v22 l-4 8 h-14 l-4-8 v-22 Z" fill="rgba(231,200,106,.16)" stroke="#e7c86a" stroke-width="1.8"/><path d="M9 32 h22 M9 54 h22 M20 24 v38 M13 26 v34 M27 26 v34" stroke="#e7c86a" stroke-width="1.1" fill="none"/><circle cx="20" cy="43" r="5" fill="#ffe9a8"/><path d="M16 62 h8 l-2 6 h-4 Z" fill="#e7c86a"/></svg><svg viewBox="0 0 40 76" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="14" stroke="#e7c86a" stroke-width="1.6"/><circle cx="20" cy="17" r="3" fill="none" stroke="#e7c86a" stroke-width="1.6"/><path d="M12 24 h16 l3 8 v22 l-4 8 h-14 l-4-8 v-22 Z" fill="rgba(231,200,106,.16)" stroke="#e7c86a" stroke-width="1.8"/><path d="M9 32 h22 M9 54 h22 M20 24 v38 M13 26 v34 M27 26 v34" stroke="#e7c86a" stroke-width="1.1" fill="none"/><circle cx="20" cy="43" r="5" fill="#ffe9a8"/><path d="M16 62 h8 l-2 6 h-4 Z" fill="#e7c86a"/></svg></div>
     <p class="bismillah" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
     <p class="salawat" lang="ar" dir="rtl">الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ<br>وَعَلَىٰ آلِكَ وَأَصْحَابِكَ يَا حَبِيبَ اللّٰهِ</p>
     <div class="madani-ribbon" aria-hidden="true"><span class="chevron-band"></span><span class="blue-pattern-band"></span><span class="green-band"></span></div>
-    <img class="dome-arch" src="dome.jpg" alt="" aria-hidden="true">
+    <div class="dome-frame" aria-hidden="true"><div class="dome-inner">
+<svg class="dome-svg" viewBox="0 0 320 268" role="img" aria-label="">
+<defs>
+<radialGradient id="domeG" cx="38%" cy="26%" r="85%"><stop offset="0%" stop-color="#3ecf7e"/><stop offset="38%" stop-color="#0cab57"/><stop offset="72%" stop-color="#087a43"/><stop offset="100%" stop-color="#004b2a"/></radialGradient>
+<linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe9a8"/><stop offset="55%" stop-color="#e7c86a"/><stop offset="100%" stop-color="#9a741d"/></linearGradient>
+<pattern id="blueTile" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#087fc2"/><path d="M11 1 21 11 11 21 1 11Z" fill="none" stroke="#07538a" stroke-width="1.4"/><g fill="none" stroke="#fff" stroke-width="1"><rect x="6.5" y="6.5" width="9" height="9"/><rect x="6.5" y="6.5" width="9" height="9" transform="rotate(45 11 11)"/></g><circle cx="11" cy="11" r="1.8" fill="#e86a17"/></pattern>
+<pattern id="chevP" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#fff"/><path d="M0 9 L8 2 L16 9 L16 12 L8 5 L0 12Z" fill="#141414"/></pattern>
+</defs>
+<g fill="#fff" opacity=".85"><circle cx="36" cy="34" r="2"/><circle cx="76" cy="18" r="1.6"/><circle cx="248" cy="22" r="2"/><circle cx="288" cy="44" r="1.6"/><circle cx="120" cy="12" r="1.4"/><circle cx="206" cy="14" r="1.4"/></g>
+<ellipse cx="160" cy="150" rx="118" ry="104" fill="#e7c86a" opacity=".18"/>
+<g stroke="#075b35" stroke-width="2">
+<path d="M34 238 V118 h20 v120Z" fill="#f3ead2"/><path d="M266 238 V118 h20 v120Z" fill="#f3ead2"/>
+<rect x="29" y="150" width="30" height="9" fill="url(#goldG)"/><rect x="261" y="150" width="30" height="9" fill="url(#goldG)"/>
+<path d="M30 118 q14-30 28 0Z" fill="url(#domeG)"/><path d="M262 118 q14-30 28 0Z" fill="url(#domeG)"/>
+<path d="M40 176 q4-9 8 0 v14 h-8Z M272 176 q4-9 8 0 v14 h-8Z" fill="#07538a"/>
+<path d="M40 204 q4-9 8 0 v14 h-8Z M272 204 q4-9 8 0 v14 h-8Z" fill="#07538a"/>
+</g>
+<g fill="url(#goldG)"><circle cx="44" cy="84" r="3.4"/><circle cx="276" cy="84" r="3.4"/><rect x="43" y="84" width="2" height="10"/><rect x="275" y="84" width="2" height="10"/></g>
+<path d="M66 196 C66 128 104 100 160 60 C216 100 254 128 254 196Z" fill="url(#domeG)" stroke="#004b2a" stroke-width="2"/>
+<g fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.6">
+<path d="M160 62 C138 104 126 148 124 196"/><path d="M160 62 C182 104 194 148 196 196"/>
+<path d="M160 62 C112 96 94 142 92 196"/><path d="M160 62 C208 96 226 142 228 196"/>
+<path d="M160 62 V196"/></g>
+<g fill="none" stroke="rgba(0,60,34,.28)" stroke-width="1.2"><path d="M84 158 q76-26 152 0"/><path d="M96 124 q64-24 128 0"/><path d="M116 94 q44-18 88 0"/></g>
+<ellipse cx="118" cy="116" rx="26" ry="46" fill="#fff" opacity=".20" transform="rotate(-18 118 116)"/>
+<g><rect x="158.6" y="26" width="2.8" height="38" fill="url(#goldG)"/><circle cx="160" cy="52" r="5" fill="url(#goldG)"/><circle cx="160" cy="40" r="3.6" fill="url(#goldG)"/>
+<path d="M168 14 a11 11 0 1 0 6 19 a13.5 13.5 0 1 1-6-19Z" fill="url(#goldG)"/></g>
+<rect x="62" y="196" width="196" height="27" fill="url(#blueTile)" stroke="#07538a" stroke-width="1.6"/>
+<g fill="#fff8e9" stroke="#07538a" stroke-width="1"><path d="M82 220 v-12 q6-9 12 0 v12Z"/><path d="M116 220 v-12 q6-9 12 0 v12Z"/><path d="M154 220 v-12 q6-9 12 0 v12Z"/><path d="M192 220 v-12 q6-9 12 0 v12Z"/><path d="M226 220 v-12 q6-9 12 0 v12Z"/></g>
+<rect x="54" y="223" width="212" height="17" fill="url(#chevP)" stroke="#141414" stroke-width="1.2"/>
+<rect x="44" y="240" width="232" height="7" fill="url(#goldG)"/>
+<rect x="30" y="247" width="260" height="9" fill="#075b35"/>
+</svg></div></div>
     <p class="welcome" data-t="heroWelcome"></p>
     <h1 id="groomName"></h1>
     <p class="amp" aria-hidden="true" data-t="amp"></p>
     <h1 id="brideName"></h1>
     <a class="scroll-cue" href="#countdown"><span data-t="scroll"></span><span class="arrow" aria-hidden="true">⌄</span></a>
-    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
+    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path fill="rgba(0,26,14,.72)" d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
   </header>
 
   <section id="intro" class="reveal">
@@ -390,7 +441,7 @@ body.urdu .salawat,body.urdu .gate-salawat,body.urdu .bismillah{font-family:var(
     <p class="script" id="footerNames"></p>
     <p class="fdate">19 · 12 · 2026</p>
     <p class="eyebrow" data-t="footerThanks"></p>
-    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
+    <svg class="skyline" viewBox="0 0 460 120" preserveAspectRatio="none" aria-hidden="true"><path fill="rgba(0,26,14,.72)" d="M0 120 V92 h34 V70 h10 V92 h26 V84 q16-26 32 0 v8 h30 V78 h8 l4-22 4 22 h8 v14 h24 q6-38 30-52 q4-14 12-20 l3-16 3 16 q8 6 12 20 q24 14 30 52 h24 V78 h8 l4-22 4 22 h8 v14 h30 v-8 q16-26 32 0 v8 h26 V70 h10 v22 h34 v28 Z"/></svg>
   </footer>
 </main>
 
